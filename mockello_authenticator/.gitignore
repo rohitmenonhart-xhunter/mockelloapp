@@ -1,0 +1,127 @@
+# Tauri Desktop App - Mockello Authenticator
+# ==========================================
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node.js dependencies
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Tauri build outputs
+src-tauri/target/
+src-tauri/gen/
+
+# Rust/Cargo
+/target
+**/*.rs.bk
+Cargo.lock
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# TypeScript
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+
+# Gatsby files
+.cache/
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# Tauri specific
+src-tauri/target
+src-tauri/Cargo.lock
+src-tauri/gen
+
+# Windows installer files
+*.msi
+*.exe
+*.deb
+*.rpm
+*.dmg
+*.AppImage
+
+# Code signing
+*.p12
+*.pfx
+*.key
+*.pem
+*.crt
+
+# Build artifacts
+build/
+bundle/
+releases/
+
+# Mockello specific
+accounts.json
+config.json
+user-data/
+logs/
